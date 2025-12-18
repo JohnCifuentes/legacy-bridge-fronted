@@ -1,0 +1,80 @@
+/* Estilos generales */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.home-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Sección de introducción */
+.intro {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #4a90e2;
+    color: #fff;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.intro h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.intro .subtitle {
+    font-size: 1.3rem;
+    font-weight: 300;
+}
+
+/* Secciones de contenido */
+section {
+    background-color: #fff;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+section h2 {
+    color: #4a90e2;
+    margin-bottom: 15px;
+}
+
+/* Listas */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 8px 0;
+    font-size: 1rem;
+}
+
+/* Enlaces y strong */
+strong {
+    color: #222;
+}
+
+/* Autor */
+.author p {
+    line-height: 1.6;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .intro h1 {
+        font-size: 2rem;
+    }
+
+    .intro .subtitle {
+        font-size: 1rem;
+    }
+}
